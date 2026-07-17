@@ -218,7 +218,7 @@ Returns all narrated stories stored in DynamoDB.
 
 # Author
 
-**Darshan Desale**
+**Mohit Patel**
 
 AWS | Full Stack Developer | AI & ML Student
 
